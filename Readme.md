@@ -54,7 +54,7 @@ c) Real DOM only
     import React from 'react';
 
 function HelloWorld() {
-  return <h1>Hello, React!</h1>;
+  return <h1>Hello, Hello!</h1>;
 }
 
 export default HelloWorld;
